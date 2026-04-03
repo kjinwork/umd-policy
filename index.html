@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>umd - Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
+  h1 { font-size: 1.5em; }
+  h2 { font-size: 1.2em; margin-top: 1.5em; }
+  p, li { font-size: 0.95em; }
+  .date { color: #666; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — umd</h1>
+<p class="date">Last updated: April 3, 2026</p>
+
+<h2>1. Overview</h2>
+<p>umd ("the App") is a mobile markdown viewer/editor with AI agent monitoring. This policy explains what data we collect, how we use it, and your choices.</p>
+
+<h2>2. Data We Collect</h2>
+<ul>
+  <li><strong>Anonymous Account:</strong> The App uses Firebase Anonymous Authentication to create a unique identifier (UID). No email, name, or personal information is required.</li>
+  <li><strong>Agent Monitoring Data:</strong> When you set up AI agent monitoring, tool usage events (tool name, timestamp, file paths) are transmitted from your development machine to Firebase Realtime Database.</li>
+  <li><strong>Synced Files:</strong> Markdown (.md) files edited by AI agents on your PC may be synced to the App for viewing. File content is stored in Firebase.</li>
+  <li><strong>Device Information:</strong> Crash reports (via Firebase Crashlytics) may include device model, OS version, and crash stack traces. This is opt-in only.</li>
+  <li><strong>Subscription Data:</strong> Purchase and subscription information is managed by RevenueCat and Google Play. We do not store payment details.</li>
+</ul>
+
+<h2>3. How We Use Data</h2>
+<ul>
+  <li>To provide real-time AI agent monitoring functionality</li>
+  <li>To sync markdown files between your PC and mobile device</li>
+  <li>To manage subscription access and feature gating</li>
+  <li>To improve app stability through crash reporting (opt-in)</li>
+</ul>
+
+<h2>4. Data Retention</h2>
+<ul>
+  <li>Agent event data is automatically deleted based on your subscription plan (Free: 1 day, Personal: 7 days, Pro: 14 days).</li>
+  <li>Inactive accounts with no activity for 30 days will have their monitoring data automatically deleted.</li>
+  <li>Local data (settings, agent configurations) is stored on your device and deleted when you uninstall the App.</li>
+</ul>
+
+<h2>5. Data Sharing</h2>
+<p>We do not sell or share your personal data with third parties. Data is shared only with:</p>
+<ul>
+  <li><strong>Firebase (Google):</strong> Authentication, database, crash reporting</li>
+  <li><strong>RevenueCat:</strong> Subscription management</li>
+</ul>
+
+<h2>6. Security</h2>
+<p>Agent monitoring data is protected by path-based security rules in Firebase. Each user can only access their own data through authenticated requests. Hook secrets are unique per agent and cannot be used to access other users' data.</p>
+
+<h2>7. Your Choices</h2>
+<ul>
+  <li>You can disable crash reporting in Settings.</li>
+  <li>You can delete your agent and its associated data from the App.</li>
+  <li>You can uninstall the App to remove all local data.</li>
+</ul>
+
+<h2>8. Children's Privacy</h2>
+<p>The App is not directed at children under 13. We do not knowingly collect data from children.</p>
+
+<h2>9. Changes</h2>
+<p>We may update this policy from time to time. Changes will be posted on this page with an updated date.</p>
+
+<h2>10. Contact</h2>
+<p>If you have questions about this policy, please contact us at: <strong>kjinwork@gmail.com</strong></p>
+</body>
+</html>
